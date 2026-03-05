@@ -1,0 +1,15 @@
+# Node / backend
+backend/node_modules/
+backend/.env
+backend/src/config/serviceAccountKey.json
+
+# React Native / frontend
+TaskManagerApp/node_modules/
+TaskManagerApp/android/.gradle/
+TaskManagerApp/android/app/build/
+TaskManagerApp/ios/Pods/
+TaskManagerApp/.env
+TaskManagerApp/.idea/
+
+# OS files
+.DS_Store
