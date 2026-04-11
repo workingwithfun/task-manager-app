@@ -2,8 +2,7 @@ import { db } from "../services/firebaseAdmin.js";
 import { Timestamp } from "firebase-admin/firestore"; // if using firebase-admin
 export const getTasks = async (req, res) => {
   try {
-
-    const snapshot = await db
+      const snapshot = await db
       .collection("tasks")
       .where("userId", "==", req.user.uid)
       .get();
